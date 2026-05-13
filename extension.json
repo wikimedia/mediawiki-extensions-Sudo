@@ -48,9 +48,14 @@
 		"SpecialSudo": "includes/specials/SpecialSudo.php",
 		"SudoHooks": "includes/SudoHooks.php"
 	},
+	"HookHandlers": {
+		"main": {
+			"class": "SudoHooks"
+		}
+	},
 	"Hooks": {
-		"UserLogoutComplete": "SudoHooks::onUserLogoutComplete",
-		"SkinTemplateNavigation::Universal": "SudoHooks::onSkinTemplateNavigation__Universal"
+		"UserLogoutComplete": "main",
+		"SkinTemplateNavigation::Universal": "main"
 	},
 	"manifest_version": 1
 }
