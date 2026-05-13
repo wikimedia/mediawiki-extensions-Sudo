@@ -19,6 +19,7 @@
 		"Sudo": {
 			"class": "SpecialSudo",
 			"services": [
+				"UserFactory",
 				"UserNameUtils"
 			]
 		}

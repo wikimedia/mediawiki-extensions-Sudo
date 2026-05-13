@@ -23,6 +23,7 @@
  */
 
 use MediaWiki\Html\Html;
+use MediaWiki\User\UserFactory;
 use MediaWiki\User\UserNameUtils;
 
 class SpecialSudo extends SpecialPage {
@@ -42,6 +43,7 @@ class SpecialSudo extends SpecialPage {
 	 * Constructor -- set up the new special page
 	 */
 	public function __construct(
+		private readonly UserFactory $userFactory,
 		private readonly UserNameUtils $userNameUtils,
 	) {
 		parent::__construct( 'Sudo' );
@@ -108,7 +110,7 @@ class SpecialSudo extends SpecialPage {
 			$this->showError( 'sudo-error-nosudo' );
 		} else {
 			$this->setHeaders();
-			$suUser = User::newFromId( $_SESSION['wsSudoId'] );
+			$suUser = $this->userFactory->newFromId( $_SESSION['wsSudoId'] );
 			$originalUser = $this->getUser();
 			$linkRenderer = $this->getLinkRenderer();
 			$this->getOutput()->addHTML( $this->msg( 'sudo-success' )
@@ -126,7 +128,7 @@ class SpecialSudo extends SpecialPage {
 		} else {
 			$out = $this->getOutput();
 			$originalUser = $this->getUser();
-			$suUser = User::newFromId( $_SESSION['wsSudoId'] );
+			$suUser = $this->userFactory->newFromId( $_SESSION['wsSudoId'] );
 
 			if ( $this->getRequest()->wasPosted() ) {
 				unset( $_SESSION['wsSudoId'] );
@@ -213,8 +215,8 @@ class SpecialSudo extends SpecialPage {
 
 	function doSudo() {
 		$originalUser = $this->getUser();
-		$u = User::newFromName( $this->target );
-		if ( $u === null ) {
+		$u = $this->userFactory->newFromName( $this->target );
+		if ( !$u ) {
 			$this->addError( 'sudo-error-sudo-invaliduser' );
 			return;
 		}
