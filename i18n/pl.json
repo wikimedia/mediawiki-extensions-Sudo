@@ -25,7 +25,7 @@
 	"sudo-error-sudo-ip": "Nie można zalogować się jako adres IP",
 	"sudo-error-sudo-nonexistent": "Taki użytkownik nie istnieje",
 	"sudo-error-sudo-self": "Nie można przelogować się na własne konto",
-	"sudo-error-nosudo": "Nie wygląda na to, abyś był(a) zalogowany(-a) jako inny użytkownik.",
+	"sudo-error-nosudo": "Wygląda na to, że nie zalogowano się jako inny użytkownik.",
 	"sudo-logpagename": "Rejestr zmian zalogowania się",
 	"sudo-logpagetext": "Jest to rejestr wszystkich zmian logowania się.",
 	"sudo-logentry": "zalogował(a) się jako $2",
