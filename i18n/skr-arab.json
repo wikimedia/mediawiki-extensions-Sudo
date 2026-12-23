@@ -1,0 +1,29 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"sudo": "ٻئے صارف دے کھاتے وچ لاگ ان کرو",
+	"unsudo": "اپݨے کھاتے تے واپس ونڄو",
+	"sudo-desc": "sudo کرݨ آلیاں کوں ٻئے صارفاں دے طور تے لاگ ان کرݨ ڈیو",
+	"sudo-personal-unsudo": "اپݨے کھاتے تے واپس ونڄو",
+	"sudo-form": "لاگ ان کرو:",
+	"sudo-user": "صارف ناں:",
+	"sudo-reason": "سبب:",
+	"sudo-submit": "لاگ ان",
+	"sudo-unsudo": "{{GENDER:$3|خوش آمدید}} $1، تساں ہݨ وکی وچ $2 دے طور تے لاگ ان او۔ اپݨے کھاتے تے واپس ونڄݨ کیتے \"{{int:sudo-unsudo-submit}}\" تے کلک کرو۔",
+	"sudo-unsudo-submit": "واپس",
+	"sudo-success": "{{GENDER:$3|خوش آمدید}} $1، تساں ہݨ وکی وچ $2 دے طور تے لاگ ان او۔",
+	"sudo-error": "sudo غلطی: $1",
+	"sudo-error-sudo-invaliduser": "غلط صارف ناں",
+	"sudo-error-sudo-ip": "IP پتہ دے طور تے لاگ ان کائنی کر سڳدے",
+	"sudo-error-sudo-nonexistent": "او صارف موجود کائنی",
+	"sudo-error-sudo-self": "اپݨے آپ وچ sudo کائنی کر سڳدے",
+	"sudo-error-nosudo": "ایویں کائنی لگدا جو تساں sudo ورت کے ٻئے صارف دے طور تے لاگ ان او۔",
+	"sudo-logpagename": "sudo لاگ",
+	"sudo-logpagetext": "ایہ sudo دے سارے استعمال دا لاگ ہے۔",
+	"sudo-logentry": "$2 دے کھاتے وچ لاگ ان تھیا",
+	"right-sudo": "ٻئے ورتن آلے دے کھاتے وچ لاگ ان تھیوو",
+	"action-sudo": "ٻئے ورتن آلے دے کھاتے وچ لاگ ان کرو"
+}
